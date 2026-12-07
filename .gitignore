@@ -40,3 +40,7 @@ $RECYCLE.BIN/
 *.njsproj
 *.sln
 *.sw?
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
